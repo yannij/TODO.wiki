@@ -3,6 +3,7 @@
     $ cd keycloak/
     $ wget https://github.com/keycloak/keycloak/releases/download/17.0.1/keycloak-17.0.1.zip
     $ unzip keycloak-17.0.1.zip
+# start Keycloak
     $ cd keycloak-17.0.1/
     $ bin/kc.sh start-dev
     ... works only for localhost URLs
@@ -18,5 +19,5 @@
     $ bin/kc.sh show-config
     ...
     $ bin/kc.sh build --db postgres
+    "postgres must already be set up according to earlier steps"
     $ bin/kc.sh start --hostname=mydomain.com --db-url-host localhost --db-username keycloak --db-password <my-password> --proxy=edge
-# start Keycloak
