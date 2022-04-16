@@ -24,3 +24,5 @@ From [Nginx X-forward headers](https://plone.lucidsolutions.co.nz/web/reversepro
       proxy_set_header        X-Forwarded-Port   443;
       proxy_set_header        X-Forwarded-Proto  https;
     }
+
+Another link about Nginx X-forward headers https://www.loadbalancer.org/blog/nginx-and-x-forwarded-for-header/
