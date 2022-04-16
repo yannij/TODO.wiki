@@ -1,0 +1,1 @@
+* install OpenJDK 11 or newer
