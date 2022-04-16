@@ -5,7 +5,7 @@
     $ unzip keycloak-17.0.1.zip
     $ cd keycloak-17.0.1/
     $ bin/kc.sh start-dev
-    ...
+    ... works only for localhost URLs
     $ bin/kc.sh start
     ERROR: You can not 'start' the server in development mode. Please re-build the server first, using 'kc.sh build' for the default production mode.
     $ bin/kc.sh build
@@ -17,4 +17,6 @@
     
     $ bin/kc.sh show-config
     ...
+    $ bin/kc.sh build --db postgres
+    $ bin/kc.sh start --hostname=mydomain.com --db-url-host localhost --db-username keycloak --db-password <my-password> --proxy=edge
 # start Keycloak
