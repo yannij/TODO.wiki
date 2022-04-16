@@ -1,10 +1,5 @@
 How to deploy Keycloak for production
-
-# Nginx
-* install nginx
-* configure https using Let's Encrypt
-* configure and enable a site for yourdomain.com
-* configure proxy headers
+* [Nginx setup](https://github.com/yannij/TODO/wiki/Setup-Nginx-for-Keycloak)
 # PostgreSQL
 * install postgres
 * set up keycloak user and database
