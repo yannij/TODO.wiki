@@ -2,6 +2,10 @@
 ## install nginx
 ## configure https using Let's Encrypt
 ## configure and enable a site for yourdomain.com
+    $ cd /etc/nginx/
+    $ sudo vi nginx.conf
+    $ sudo vi sites-enabled/my-domain.com
+    $ sudo systemctl restart nginx
 ## configure proxy headers
 According to Keycloak directions at [reverseproxy](https://www.keycloak.org/server/reverseproxy) the following HTTP headers need to be set: `X-Forwarded-For, X-Forwarded-Proto, and "preserve the original 'Host'"`. See references below, for ways to set these headers.
 ## enable new configuration
