@@ -19,5 +19,5 @@
     $ bin/kc.sh show-config
     ...
     $ bin/kc.sh build --db postgres
-    "postgres must already be set up according to earlier steps"
+    "postgres must already be set up as described in earlier steps"
     $ bin/kc.sh start --hostname=mydomain.com --db-url-host localhost --db-username keycloak --db-password <my-password> --proxy=edge
